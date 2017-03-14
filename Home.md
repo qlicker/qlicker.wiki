@@ -12,10 +12,10 @@ Qlicker is an application that will make it easier for professors to integrate s
 * [Architecture Overview](#)
 * [Database and Data Structure](#)
 * [Development Guide](#)
+* [Meteor Method API List](#)
 
 ### Deploying Qlicker
 * [Deploying Manually](#)
 * [Docker Deployment](#)
-
 
 
