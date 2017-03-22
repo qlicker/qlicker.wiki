@@ -4,9 +4,9 @@ Qlicker is an application that will make it easier for professors to integrate s
 
 
 ### Using Qlicker
-* [Student User Manual](docs/UserManual-Student.md)
-* [Professor User Manual](docs/UserManual-Professor.md)
-* [Admin User Manual](docs/UserManual-Admin.md)
+* [Student User Manual](/docs/UserManual-Student.md)
+* [Professor User Manual](/blob/master/docs/UserManual-Professor.md)
+* [Admin User Manual](/master/docs/UserManual-Admin.md)
 
 ### Developing Qlicker
 * [Architecture Overview](#)
